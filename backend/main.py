@@ -13,10 +13,12 @@ import base64
 from functools import lru_cache
 
 app = FastAPI(title="World Year Dashboard API")
-
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://localhost:3000",
+        "https://world-year-analysis-dashboard-app.netlify.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
