@@ -23,7 +23,7 @@ app.add_middleware(
 )
 
 MIN_YEAR = 2000
-MAX_YEAR = 2025
+MAX_YEAR = 2022
 
 
 @app.get("/")
@@ -185,3 +185,4 @@ def get_year_data(year: int):
 
         # # venv\Scripts\activate
         # uvicorn main:app --reload
+        #npm start

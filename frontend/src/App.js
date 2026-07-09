@@ -10,7 +10,9 @@ function App() {
     setData(null);
 
     try {
-      const res = await fetch(`http://127.0.0.1:8000/api/year/${year}`);
+      const res = await fetch(
+  `${process.env.REACT_APP_API_URL}/api/year/${year}`
+);
       const result = await res.json();
       setData(result);
     } catch (error) {
